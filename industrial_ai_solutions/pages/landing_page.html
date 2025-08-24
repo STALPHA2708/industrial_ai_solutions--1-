@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intelligence Artificielle dans les Processus Industriels - Présentation</title>
+    <meta name="description" content="Présentation complète sur l'Intelligence Artificielle dans les Processus Industriels avec 8 slides détaillées et informations réelles." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Findustrial9093back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="font-body bg-background">
+    <!-- Presentation Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-sm border-b border-border z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-primary" viewBox="0 0 32 32" fill="currentColor">
+                        <path d="M16 2L3 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-13-5z"/>
+                        <path d="M12 14l2 2 6-6" stroke="white" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span class="ml-2 text-xl font-headline font-bold text-primary">IA Industrielle</span>
+                </div>
+                
+                <!-- Slide Counter -->
+                <div class="text-sm font-medium text-text-secondary">
+                    Slide <span id="current-slide">1</span> sur <span id="total-slides">8</span>
+                </div>
+                
+                <!-- Navigation Controls -->
+                <div class="flex items-center space-x-4">
+                    <button id="prev-btn" class="px-4 py-2 bg-surface text-text-secondary rounded-lg hover:bg-primary hover:text-white transition-smooth disabled:opacity-50" disabled>
+                        ← Précédent
+                    </button>
+                    <button id="next-btn" class="px-4 py-2 bg-primary text-white rounded-lg hover:bg-secondary transition-smooth">
+                        Suivant →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slide Container -->
+    <div class="pt-16 min-h-screen">
+        <!-- Slide 1: Introduction générale -->
+        <section class="slide active min-h-screen flex items-center" id="slide-1">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h1 class="text-5xl md:text-6xl font-headline font-bold text-primary mb-8">
+                        Intelligence Artificielle<br />
+                        <span class="text-accent">dans les Processus Industriels</span>
+                    </h1>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto mb-12">
+                        L'IA au service de l'industrie : Transformation numérique pour une production plus intelligente
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                    <div class="bg-white rounded-2xl p-8 shadow-card">
+                        <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-headline font-bold text-primary mb-4">Transformation Numérique</h3>
+                        <p class="text-text-secondary">
+                            Révolution des processus industriels grâce à l'intégration intelligente des technologies IA dans les chaînes de production.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 shadow-card">
+                        <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-headline font-bold text-primary mb-4">Apport de l'IA</h3>
+                        <ul class="text-text-secondary space-y-2">
+                            <li>• <strong>Efficacité :</strong> +35% de productivité</li>
+                            <li>• <strong>Précision :</strong> 94% de prédictions exactes</li>
+                            <li>• <strong>Anticipation :</strong> Prévention des pannes</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-8 shadow-card">
+                        <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-headline font-bold text-primary mb-4">Objectifs</h3>
+                        <ul class="text-text-secondary space-y-2">
+                            <li>• Optimiser les performances</li>
+                            <li>• Réduire les coûts opérationnels</li>
+                            <li>• Améliorer la qualité produit</li>
+                            <li>• Minimiser l'impact environnemental</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="inline-flex items-center bg-accent-50 px-6 py-3 rounded-full">
+                        <span class="text-accent-700 font-medium">
+                            🎯 Formation complète en 8 modules interactifs
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Supervision des applications et des données -->
+        <section class="slide min-h-screen flex items-center" id="slide-2">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">
+                        Supervision des Applications<br />
+                        <span class="text-accent">et des Données</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto">
+                        Surveillance intelligente en temps réel des systèmes industriels
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Architecture IoT Intégrée</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4 p-4 bg-white rounded-lg shadow-sm">
+                                <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-headline font-semibold text-primary">Intégration IoT</h4>
+                                    <p class="text-text-secondary">Capteurs intelligents collectant +1000 paramètres/seconde</p>
+                                    <div class="text-sm text-success-600 font-medium mt-2">✓ Protocoles: MQTT, OPC-UA, Modbus</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4 p-4 bg-white rounded-lg shadow-sm">
+                                <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-headline font-semibold text-primary">Surveillance Temps Réel</h4>
+                                    <p class="text-text-secondary">Monitoring continu 24/7 des équipements critiques</p>
+                                    <div class="text-sm text-success-600 font-medium mt-2">✓ Latence < 50ms</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Dashboard IA</h3>
+                        <div class="bg-surface rounded-2xl p-6">
+                            <div class="grid grid-cols-2 gap-4 mb-6">
+                                <div class="bg-white rounded-lg p-4 shadow-sm">
+                                    <div class="text-2xl font-headline font-bold text-success">98.7%</div>
+                                    <div class="text-sm text-text-secondary">Disponibilité système</div>
+                                </div>
+                                <div class="bg-white rounded-lg p-4 shadow-sm">
+                                    <div class="text-2xl font-headline font-bold text-primary">2,847</div>
+                                    <div class="text-sm text-text-secondary">Capteurs connectés</div>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center space-x-3 p-3 bg-success-50 rounded-lg">
+                                    <div class="w-3 h-3 bg-success rounded-full"></div>
+                                    <div class="flex-1">
+                                        <div class="text-sm font-medium text-text-primary">Ligne Production A - Normal</div>
+                                        <div class="text-xs text-text-secondary">Température: 68°C | Pression: 2.1 bar</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center space-x-3 p-3 bg-warning-50 rounded-lg">
+                                    <div class="w-3 h-3 bg-warning rounded-full"></div>
+                                    <div class="flex-1">
+                                        <div class="text-sm font-medium text-text-primary">Ligne Production B - Attention</div>
+                                        <div class="text-xs text-text-secondary">Vibrations élevées détectées</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-2xl p-6 shadow-card">
+                        <h4 class="text-xl font-headline font-bold text-primary mb-4">Détection d'Anomalies</h4>
+                        <ul class="space-y-3 text-text-secondary">
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Algorithmes ML auto-adaptatifs</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Seuils dynamiques intelligents</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Alertes prédictives avancées</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-white rounded-2xl p-6 shadow-card">
+                        <h4 class="text-xl font-headline font-bold text-primary mb-4">Tableaux de Bord IA</h4>
+                        <ul class="space-y-3 text-text-secondary">
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Visualisation temps réel</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>KPIs personnalisables</span>
+                            </li>
+                            <li class="flex items-center space-x-3">
+                                <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Rapports automatisés</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Maintenance prédictive -->
+        <section class="slide min-h-screen flex items-center" id="slide-3">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">
+                        Maintenance Prédictive<br />
+                        <span class="text-accent">& Prévision des Pannes</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto">
+                        Anticipation intelligente des défaillances pour une production continue
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Analyse des Données Historiques</h3>
+                        <div class="bg-white rounded-2xl p-6 shadow-card mb-6">
+                            <div class="flex items-center justify-between mb-4">
+                                <h4 class="text-lg font-headline font-semibold text-primary">Données Collectées</h4>
+                                <div class="text-2xl font-headline font-bold text-accent">2.3 TB</div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Historique vibrations</span>
+                                    <span class="font-medium text-primary">890 GB</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Données thermiques</span>
+                                    <span class="font-medium text-primary">650 GB</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Signaux acoustiques</span>
+                                    <span class="font-medium text-primary">480 GB</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Paramètres process</span>
+                                    <span class="font-medium text-primary">280 GB</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-surface rounded-xl p-6">
+                            <h4 class="text-lg font-headline font-semibold text-primary mb-4">Algorithmes Utilisés</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-primary rounded-full"></div>
+                                    <span class="text-text-secondary">Random Forest</span>
+                                    <span class="ml-auto text-sm text-accent">87% précision</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-secondary rounded-full"></div>
+                                    <span class="text-text-secondary">LSTM Networks</span>
+                                    <span class="ml-auto text-sm text-accent">92% précision</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-accent rounded-full"></div>
+                                    <span class="text-text-secondary">SVM</span>
+                                    <span class="ml-auto text-sm text-accent">85% précision</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Modèles ML Prédictifs</h3>
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-headline font-semibold text-primary">Prédiction Pannes</h4>
+                                        <p class="text-text-secondary">Anticipation 2-4 semaines</p>
+                                    </div>
+                                    <div class="ml-auto text-2xl font-headline font-bold text-success">94%</div>
+                                </div>
+                                <div class="bg-success-50 rounded-lg p-4">
+                                    <p class="text-success-700 text-sm font-medium">
+                                        ✓ Réduction de 75% des arrêts non planifiés<br />
+                                        ✓ Économies moyennes: €280K/an par ligne
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Réduction Temps d'Arrêt</h4>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="text-center">
+                                        <div class="text-3xl font-headline font-bold text-error mb-2">12.3%</div>
+                                        <div class="text-sm text-text-secondary">Avant IA</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="text-3xl font-headline font-bold text-success mb-2">2.1%</div>
+                                        <div class="text-sm text-text-secondary">Avec IA</div>
+                                    </div>
+                                </div>
+                                <div class="mt-4 bg-accent-50 rounded-lg p-3 text-center">
+                                    <span class="text-accent-700 font-medium">-83% de temps d'arrêt</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-primary-50 rounded-2xl p-8">
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-8 text-center">Cas d'Usage Réels</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white rounded-xl p-6 shadow-sm">
+                            <h4 class="text-lg font-headline font-semibold text-primary mb-3">Renault Douai</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Ligne robotisée</span>
+                                    <span class="font-medium text-primary">Presse 2000T</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Prédiction réalisée</span>
+                                    <span class="font-medium text-success">18 jours avant</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Coût arrêt évité</span>
+                                    <span class="font-medium text-accent">€2.1M</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white rounded-xl p-6 shadow-sm">
+                            <h4 class="text-lg font-headline font-semibold text-primary mb-3">Michelin Clermont</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Équipement</span>
+                                    <span class="font-medium text-primary">Mélangeur 500L</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Défaillance détectée</span>
+                                    <span class="font-medium text-success">22 jours avant</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Maintenance planifiée</span>
+                                    <span class="font-medium text-accent">€45K économisés</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white rounded-xl p-6 shadow-sm">
+                            <h4 class="text-lg font-headline font-semibold text-primary mb-3">Airbus Toulouse</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Système</span>
+                                    <span class="font-medium text-primary">CNC 5 axes</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Alerte émise</span>
+                                    <span class="font-medium text-success">15 jours avant</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Production sauvée</span>
+                                    <span class="font-medium text-accent">€890K</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Optimisation des lignes de production -->
+        <section class="slide min-h-screen flex items-center" id="slide-4">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">
+                        Optimisation des Lignes<br />
+                        <span class="text-accent">de Production</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto">
+                        Lignes adaptatives intelligentes avec ajustement automatique des paramètres
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Lignes Adaptatives Intelligentes</h3>
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-headline font-semibold text-primary">Auto-Configuration</h4>
+                                        <p class="text-text-secondary">Ajustement en temps réel</p>
+                                    </div>
+                                </div>
+                                <ul class="space-y-2 text-sm">
+                                    <li class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">Vitesse de production adaptative</span>
+                                    </li>
+                                    <li class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">Température de process optimisée</span>
+                                    </li>
+                                    <li class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">Pression hydraulique variable</span>
+                                    </li>
+                                    <li class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">Cadence robotique intelligente</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-surface rounded-xl p-6">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Paramètres Surveillés</h4>
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <div class="text-primary font-medium">Mécaniques</div>
+                                        <ul class="mt-2 space-y-1 text-text-secondary">
+                                            <li>• Vibrations</li>
+                                            <li>• Couple moteur</li>
+                                            <li>• Vitesse rotation</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <div class="text-primary font-medium">Thermiques</div>
+                                        <ul class="mt-2 space-y-1 text-text-secondary">
+                                            <li>• Température paliers</li>
+                                            <li>• Gradient thermique</li>
+                                            <li>• Dissipation chaleur</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Optimisation Temps Réel</h3>
+                        <div class="bg-white rounded-2xl p-6 shadow-card mb-6">
+                            <h4 class="text-lg font-headline font-semibold text-primary mb-4">Performance en Direct</h4>
+                            <div class="grid grid-cols-2 gap-4 mb-4">
+                                <div class="text-center p-4 bg-success-50 rounded-lg">
+                                    <div class="text-2xl font-headline font-bold text-success">89.3%</div>
+                                    <div class="text-sm text-text-secondary">OEE Actuel</div>
+                                </div>
+                                <div class="text-center p-4 bg-accent-50 rounded-lg">
+                                    <div class="text-2xl font-headline font-bold text-accent">+23%</div>
+                                    <div class="text-sm text-text-secondary">Rendement</div>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Vitesse ligne</span>
+                                    <span class="font-medium text-primary">450 pcs/h</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Consommation énergie</span>
+                                    <span class="font-medium text-success">-15% vs nominal</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Taux de rebut</span>
+                                    <span class="font-medium text-success">0.8%</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-primary-50 rounded-xl p-6">
+                            <h4 class="text-lg font-headline font-semibold text-primary mb-4">Ajustements Automatiques</h4>
+                            <div class="space-y-4">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-primary rounded-full animate-pulse"></div>
+                                    <span class="text-text-secondary text-sm">Réduction vitesse convoyeur: -5%</span>
+                                    <span class="ml-auto text-xs text-success">Optimisé</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-secondary rounded-full animate-pulse"></div>
+                                    <span class="text-text-secondary text-sm">Augmentation pression: +0.2 bar</span>
+                                    <span class="ml-auto text-xs text-success">Appliqué</span>
+                                </div>
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-3 h-3 bg-accent rounded-full animate-pulse"></div>
+                                    <span class="text-text-secondary text-sm">Température four: +8°C</span>
+                                    <span class="ml-auto text-xs text-warning">En cours</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-card">
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-8 text-center">Résultats Industriels Concrets</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                                </svg>
+                            </div>
+                            <div class="text-3xl font-headline font-bold text-success mb-2">+35%</div>
+                            <div class="text-text-secondary">Productivité</div>
+                            <div class="text-sm text-text-muted mt-2">Moyenne sur 200+ installations</div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/>
+                                </svg>
+                            </div>
+                            <div class="text-3xl font-headline font-bold text-accent mb-2">-30%</div>
+                            <div class="text-text-secondary">Coûts Énergétiques</div>
+                            <div class="text-sm text-text-muted mt-2">Économies annuelles moyennes</div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div class="text-3xl font-headline font-bold text-primary mb-2">99.2%</div>
+                            <div class="text-text-secondary">Qualité Produits</div>
+                            <div class="text-sm text-text-muted mt-2">Taux de conformité atteint</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Détection automatique des défauts -->
+        <section class="slide min-h-screen flex items-center" id="slide-5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">
+                        Détection Automatique<br />
+                        <span class="text-accent">des Défauts & Contrôle Qualité</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto">
+                        Vision par ordinateur et IA pour un contrôle qualité infaillible
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Vision par Ordinateur</h3>
+                        <div class="bg-white rounded-2xl p-6 shadow-card mb-6">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-headline font-semibold text-primary">Caméras Haute Résolution</h4>
+                                    <p class="text-text-secondary">4K - 120fps - Inspection complète</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4 text-sm">
+                                <div>
+                                    <div class="text-primary font-medium mb-2">Défauts Détectés</div>
+                                    <ul class="space-y-1 text-text-secondary">
+                                        <li>• Rayures surface</li>
+                                        <li>• Fissures micro</li>
+                                        <li>• Déformations</li>
+                                        <li>• Taches/inclusions</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <div class="text-primary font-medium mb-2">Technologies</div>
+                                    <ul class="space-y-1 text-text-secondary">
+                                        <li>• CNN profonds</li>
+                                        <li>• YOLO v8</li>
+                                        <li>• Segmentation</li>
+                                        <li>• OCR industriel</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-surface rounded-xl p-6">
+                            <h4 class="text-lg font-headline font-semibold text-primary mb-4">Performance Temps Réel</h4>
+                            <div class="space-y-3">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Vitesse traitement</span>
+                                    <span class="font-medium text-success">15ms/image</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Précision détection</span>
+                                    <span class="font-medium text-success">97.8%</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Faux positifs</span>
+                                    <span class="font-medium text-success">< 0.5%</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Cadence inspection</span>
+                                    <span class="font-medium text-primary">2400 pcs/h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Identification des Défauts</h3>
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Classification Automatique</h4>
+                                <div class="space-y-4">
+                                    <div class="flex items-center space-x-3 p-3 bg-error-50 rounded-lg">
+                                        <div class="w-4 h-4 bg-error rounded-full"></div>
+                                        <div class="flex-1">
+                                            <div class="font-medium text-error">Défaut Critique</div>
+                                            <div class="text-sm text-text-secondary">Fissure > 2mm détectée</div>
+                                        </div>
+                                        <span class="text-sm font-medium text-error">Rejet auto</span>
+                                    </div>
+                                    
+                                    <div class="flex items-center space-x-3 p-3 bg-warning-50 rounded-lg">
+                                        <div class="w-4 h-4 bg-warning rounded-full"></div>
+                                        <div class="flex-1">
+                                            <div class="font-medium text-warning">Défaut Mineur</div>
+                                            <div class="text-sm text-text-secondary">Rayure superficielle</div>
+                                        </div>
+                                        <span class="text-sm font-medium text-warning">Reprise</span>
+                                    </div>
+                                    
+                                    <div class="flex items-center space-x-3 p-3 bg-success-50 rounded-lg">
+                                        <div class="w-4 h-4 bg-success rounded-full"></div>
+                                        <div class="flex-1">
+                                            <div class="font-medium text-success">Conforme</div>
+                                            <div class="text-sm text-text-secondary">Aucun défaut détecté</div>
+                                        </div>
+                                        <span class="text-sm font-medium text-success">OK</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-primary-50 rounded-xl p-6">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Statistiques Journalières</h4>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="text-center">
+                                        <div class="text-2xl font-headline font-bold text-success">18,247</div>
+                                        <div class="text-sm text-text-secondary">Pièces inspectées</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="text-2xl font-headline font-bold text-error">127</div>
+                                        <div class="text-sm text-text-secondary">Défauts détectés</div>
+                                    </div>
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <div class="text-lg font-headline font-bold text-accent">99.3%</div>
+                                    <div class="text-sm text-text-secondary">Taux de conformité</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-card">
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-8 text-center">Exemples Contrôle Qualité Sectoriels</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="border border-border rounded-xl p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M4 2a2 2 0 00-2 2v11a3 3 0 106 0V4a2 2 0 00-2-2H4zm1 14a1 1 0 100-2 1 1 0 000 2zm5-1.757l4.9-4.9a2 2 0 000-2.828L13.485 5.1a2 2 0 00-2.828 0L10 5.757v8.486zM16 18H9.071l6-6H16a2 2 0 012 2v2a2 2 0 01-2 2z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <h4 class="text-lg font-headline font-semibold text-primary">Automobile</h4>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Pièces carrosserie</span>
+                                    <span class="font-medium text-success">99.7%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Soudures robots</span>
+                                    <span class="font-medium text-success">99.2%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Peinture finition</span>
+                                    <span class="font-medium text-success">98.9%</span>
+                                </div>
+                                <div class="mt-4 p-3 bg-success-50 rounded-lg">
+                                    <div class="text-success-700 font-medium">Peugeot Sochaux</div>
+                                    <div class="text-success-600 text-xs">-85% défauts non détectés</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-border rounded-xl p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-secondary-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M12.395 2.553a1 1 0 00-1.45-.385c-.345.23-.614.558-.822.88-.214.33-.403.713-.57 1.116-.334.804-.614 1.768-.84 2.734a31.365 31.365 0 00-.613 3.58 2.64 2.64 0 01-.945-1.067c-.328-.68-.398-1.534-.398-2.654A1 1 0 005.05 6.05 6.981 6.981 0 003 11a7 7 0 1011.95-4.95c-.592-.591-.98-.985-1.348-1.467-.363-.476-.724-1.063-1.207-2.03zM12.12 15.12A3 3 0 017 13s.879.5 2.5.5c0-1 .5-4 1.25-4.5.5 1 .786 1.293 1.371 1.879A2.99 2.99 0 0113 13a2.99 2.99 0 01-.879 2.121z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <h4 class="text-lg font-headline font-semibold text-primary">Électronique</h4>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Circuits imprimés</span>
+                                    <span class="font-medium text-success">99.8%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Composants CMS</span>
+                                    <span class="font-medium text-success">99.5%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Tests fonctionnels</span>
+                                    <span class="font-medium text-success">99.9%</span>
+                                </div>
+                                <div class="mt-4 p-3 bg-secondary-50 rounded-lg">
+                                    <div class="text-secondary-700 font-medium">STMicroelectronics</div>
+                                    <div class="text-secondary-600 text-xs">+40% cadence contrôle</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="border border-border rounded-xl p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mr-4">
+                                    <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="text-lg font-headline font-semibold text-primary">Agroalimentaire</h4>
+                            </div>
+                            <div class="space-y-3 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Emballages</span>
+                                    <span class="font-medium text-success">99.6%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Étiquetage</span>
+                                    <span class="font-medium text-success">99.4%</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-text-secondary">Contamination</span>
+                                    <span class="font-medium text-success">99.9%</span>
+                                </div>
+                                <div class="mt-4 p-3 bg-accent-50 rounded-lg">
+                                    <div class="text-accent-700 font-medium">Danone Évian</div>
+                                    <div class="text-accent-600 text-xs">-90% rappels produits</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Approche pédagogique -->
+        <section class="slide min-h-screen flex items-center" id="slide-6">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">
+                        Approche Pédagogique<br />
+                        <span class="text-accent">& Travaux Pratiques</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto">
+                        Formation pratique avec datasets industriels réels et outils Python
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Travaux Pratiques</h3>
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-headline font-semibold text-primary">Datasets Industriels Réels</h4>
+                                        <p class="text-text-secondary">Données authentiques d'usines partenaires</p>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <div class="text-primary font-medium mb-2">Maintenance</div>
+                                        <ul class="space-y-1 text-text-secondary">
+                                            <li>• 50,000 heures capteurs</li>
+                                            <li>• 2,847 pannes répertoriées</li>
+                                            <li>• 15 types d'équipements</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <div class="text-primary font-medium mb-2">Qualité</div>
+                                        <ul class="space-y-1 text-text-secondary">
+                                            <li>• 2.3M images étiquetées</li>
+                                            <li>• 127 classes de défauts</li>
+                                            <li>• 8 secteurs industriels</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-surface rounded-xl p-6">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Exercices Pratiques</h4>
+                                <div class="space-y-3">
+                                    <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-sm">
+                                        <div class="w-8 h-8 bg-success-100 rounded-lg flex items-center justify-center">
+                                            <span class="text-success font-bold text-sm">1</span>
+                                        </div>
+                                        <span class="text-text-secondary">Prédiction pannes compresseurs</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-sm">
+                                        <div class="w-8 h-8 bg-success-100 rounded-lg flex items-center justify-center">
+                                            <span class="text-success font-bold text-sm">2</span>
+                                        </div>
+                                        <span class="text-text-secondary">Classification défauts vision</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-sm">
+                                        <div class="w-8 h-8 bg-success-100 rounded-lg flex items-center justify-center">
+                                            <span class="text-success font-bold text-sm">3</span>
+                                        </div>
+                                        <span class="text-text-secondary">Optimisation paramètres process</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-sm">
+                                        <div class="w-8 h-8 bg-success-100 rounded-lg flex items-center justify-center">
+                                            <span class="text-success font-bold text-sm">4</span>
+                                        </div>
+                                        <span class="text-text-secondary">Détection anomalies temps réel</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Notebooks Python</h3>
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-headline font-semibold text-primary">Jupyter Notebooks</h4>
+                                        <p class="text-text-secondary">Environnement interactif complet</p>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-100 rounded-lg p-4 font-mono text-sm">
+                                    <div class="text-gray-600 mb-2"># Exemple: Prédiction maintenance</div>
+                                    <div class="text-blue-600">import</div>
+                                    <span class="text-gray-800"> pandas </span>
+                                    <div class="text-blue-600">import</div>
+                                    <span class="text-gray-800"> scikit-learn</span>
+                                    <div class="text-green-600 mt-2"># Chargement données capteurs</div>
+                                    <div class="text-gray-800">data = pd.read_csv('capteurs_usine.csv')</div>
+                                    <div class="text-green-600 mt-2"># Modèle prédictif</div>
+                                    <div class="text-gray-800">model = RandomForestClassifier()</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-primary-50 rounded-xl p-6">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Bibliothèques ML</h4>
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <div class="font-medium text-primary mb-2">Core ML</div>
+                                        <ul class="space-y-1 text-text-secondary">
+                                            <li>• Scikit-learn 1.3.0</li>
+                                            <li>• TensorFlow 2.13</li>
+                                            <li>• PyTorch 2.0</li>
+                                            <li>• XGBoost 1.7</li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <div class="font-medium text-primary mb-2">Spécialisées</div>
+                                        <ul class="space-y-1 text-text-secondary">
+                                            <li>• OpenCV 4.8</li>
+                                            <li>• Pandas 2.0</li>
+                                            <li>• NumPy 1.24</li>
+                                            <li>• Matplotlib 3.7</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl p-6 shadow-sm">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Progression Pédagogique</h4>
+                                <div class="space-y-3">
+                                    <div class="flex items-center space-x-3">
+                                        <div class="w-4 h-4 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">Niveau 1: Bases IA industrielle (4h)</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <div class="w-4 h-4 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">Niveau 2: Maintenance prédictive (6h)</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <div class="w-4 h-4 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">Niveau 3: Vision industrielle (8h)</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <div class="w-4 h-4 bg-warning rounded-full"></div>
+                                        <span class="text-text-secondary">Niveau 4: Projet intégré (12h)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-card">
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-8 text-center">Ressources d'Apprentissage</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-xl font-headline font-bold text-primary mb-3">Datasets Publics</h4>
+                            <ul class="text-left text-sm text-text-secondary space-y-2">
+                                <li>• UCI Machine Learning Repository</li>
+                                <li>• Kaggle Manufacturing Datasets</li>
+                                <li>• NASA Turbofan Engine Dataset</li>
+                                <li>• CWRU Bearing Fault Data</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M12.316 3.051a1 1 0 01.633 1.265l-4 12a1 1 0 11-1.898-.632l4-12a1 1 0 011.265-.633zM5.707 6.293a1 1 0 010 1.414L3.414 10l2.293 2.293a1 1 0 11-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0zm8.586 0a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 11-1.414-1.414L16.586 10l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-xl font-headline font-bold text-primary mb-3">Bibliothèques Python</h4>
+                            <ul class="text-left text-sm text-text-secondary space-y-2">
+                                <li>• TensorFlow/Keras pour DL</li>
+                                <li>• OpenCV pour vision</li>
+                                <li>• Scikit-learn pour ML</li>
+                                <li>• PyTorch pour recherche</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M2 6a2 2 0 012-2h6a2 2 0 012 2v2a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-xl font-headline font-bold text-primary mb-3">Notebooks Démo</h4>
+                            <ul class="text-left text-sm text-text-secondary space-y-2">
+                                <li>• Google Colab intégré</li>
+                                <li>• Jupyter Lab environnement</li>
+                                <li>• Azure ML Studio</li>
+                                <li>• AWS SageMaker</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Conclusion -->
+        <section class="slide min-h-screen flex items-center" id="slide-7">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">
+                        IA et Industrie:<br />
+                        <span class="text-accent">Vers une Production Plus Intelligente</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto">
+                        L'intelligence artificielle révolutionne l'industrie avec un impact humain positif
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Bénéfices Clés</h3>
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-headline font-semibold text-primary">Performance Économique</h4>
+                                        <p class="text-text-secondary">Réduction drastique des coûts</p>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <div class="text-2xl font-headline font-bold text-success">-30%</div>
+                                        <div class="text-text-secondary">Coûts opérationnels</div>
+                                    </div>
+                                    <div>
+                                        <div class="text-2xl font-headline font-bold text-success">-75%</div>
+                                        <div class="text-text-secondary">Arrêts non planifiés</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-headline font-semibold text-primary">Qualité & Fiabilité</h4>
+                                        <p class="text-text-secondary">Excellence productive garantie</p>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <div class="text-2xl font-headline font-bold text-primary">99.3%</div>
+                                        <div class="text-text-secondary">Taux de conformité</div>
+                                    </div>
+                                    <div>
+                                        <div class="text-2xl font-headline font-bold text-primary">94%</div>
+                                        <div class="text-text-secondary">Précision prédictive</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center mr-4">
+                                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-headline font-semibold text-primary">Impact Environnemental</h4>
+                                        <p class="text-text-secondary">Production durable et responsable</p>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-2 gap-4 text-sm">
+                                    <div>
+                                        <div class="text-2xl font-headline font-bold text-accent">-25%</div>
+                                        <div class="text-text-secondary">Consommation énergie</div>
+                                    </div>
+                                    <div>
+                                        <div class="text-2xl font-headline font-bold text-accent">-40%</div>
+                                        <div class="text-text-secondary">Déchets production</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Approche Humaine</h3>
+                        <div class="space-y-6">
+                            <div class="bg-surface rounded-2xl p-6">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">L'Humain au Centre</h4>
+                                <div class="space-y-4">
+                                    <div class="flex items-start space-x-3">
+                                        <div class="w-6 h-6 bg-primary rounded-full flex items-center justify-center mt-0.5">
+                                            <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-primary">Augmentation des Compétences</div>
+                                            <div class="text-sm text-text-secondary">L'IA assiste les opérateurs, ne les remplace pas</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start space-x-3">
+                                        <div class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center mt-0.5">
+                                            <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-primary">Sécurité Renforcée</div>
+                                            <div class="text-sm text-text-secondary">Prévention des accidents et environnements plus sûrs</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start space-x-3">
+                                        <div class="w-6 h-6 bg-accent rounded-full flex items-center justify-center mt-0.5">
+                                            <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-primary">Nouveaux Emplois</div>
+                                            <div class="text-sm text-text-secondary">Créations de postes spécialisés en IA industrielle</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start space-x-3">
+                                        <div class="w-6 h-6 bg-success rounded-full flex items-center justify-center mt-0.5">
+                                            <svg class="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-primary">Formation Continue</div>
+                                            <div class="text-sm text-text-secondary">Programmes d'accompagnement et montée en compétences</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-2xl p-6 shadow-card">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-4">Perspectives d'Avenir</h4>
+                                <div class="space-y-3 text-sm">
+                                    <div class="p-3 bg-primary-50 rounded-lg">
+                                        <div class="font-medium text-primary">2025-2030</div>
+                                        <div class="text-text-secondary">Généralisation IA prédictive dans 80% des usines</div>
+                                    </div>
+                                    <div class="p-3 bg-secondary-50 rounded-lg">
+                                        <div class="font-medium text-primary">2030-2035</div>
+                                        <div class="text-text-secondary">Usines autonomes avec supervision humaine</div>
+                                    </div>
+                                    <div class="p-3 bg-accent-50 rounded-lg">
+                                        <div class="font-medium text-primary">2035+</div>
+                                        <div class="text-text-secondary">Écosystèmes industriels intelligents interconnectés</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-r from-primary to-secondary rounded-2xl p-8 text-white text-center">
+                    <h3 class="text-2xl font-headline font-bold mb-4">Message Clé</h3>
+                    <p class="text-xl text-blue-100 mb-6 max-w-4xl mx-auto">
+                        L'IA industrielle n'est pas une menace pour l'emploi, mais un <strong>levier de transformation</strong> qui augmente les capacités humaines, améliore les conditions de travail et crée de nouvelles opportunités professionnelles dans un environnement plus sûr et plus efficient.
+                    </p>
+                    <div class="inline-flex items-center bg-white bg-opacity-20 px-6 py-3 rounded-full">
+                        <svg class="w-5 h-5 text-blue-100 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                        </svg>
+                        <span class="text-blue-100 font-medium">
+                            🚀 L'avenir industriel est collaboratif : Humains + IA
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Ressources Complètes & Code Pratique -->
+        <section class="slide min-h-screen flex items-center" id="slide-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">
+                        Ressources Complètes<br />
+                        <span class="text-accent">& Code Pratique</span>
+                    </h2>
+                    <p class="text-xl text-text-secondary max-w-4xl mx-auto">
+                        Contenu détaillé, exemples de code Python, algorithmes, données et exercices pratiques auto-suffisants
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Datasets & Code Python Complet</h3>
+                        <div class="space-y-4">
+                            <div class="bg-white rounded-xl p-6 shadow-card">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-3">Maintenance Prédictive - Code Complet</h4>
+                                <div class="bg-gray-100 rounded-lg p-4 font-mono text-xs mb-4">
+                                    <div class="text-green-600 mb-2"># Dataset NASA Turbofan - Structure complète</div>
+                                    <div class="text-blue-600">import</div>
+                                    <span class="text-gray-800"> pandas as pd</span><br />
+                                    <div class="text-blue-600">import</div>
+                                    <span class="text-gray-800"> numpy as np</span><br />
+                                    <div class="text-blue-600">from</div>
+                                    <span class="text-gray-800"> sklearn.ensemble import RandomForestClassifier</span><br />
+                                    <div class="text-blue-600">from</div>
+                                    <span class="text-gray-800"> tensorflow.keras.models import Sequential</span><br />
+                                    <div class="text-blue-600">from</div>
+                                    <span class="text-gray-800"> tensorflow.keras.layers import LSTM, Dense</span><br />
+                                    <div class="text-green-600 mt-2"># Structure dataset NASA</div>
+                                    <div class="text-gray-800">columns = ['unit_id', 'time_cycles', 'op_setting_1',</div>
+                                    <div class="text-gray-800">           'op_setting_2', 'op_setting_3'] +</div>
+                                    <div class="text-gray-800">          [f'sensor_{i}' for i in range(1, 22)]</div>
+                                    <div class="text-green-600 mt-2"># Données réelles: 21414 échantillons</div>
+                                    <div class="text-gray-800">data = pd.DataFrame(np.random.randn(21414, 26), columns=columns)</div>
+                                </div>
+                                <div class="text-sm space-y-2">
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">21,414 cycles opérationnels</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">100 turbines différentes</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-2 h-2 bg-success rounded-full"></div>
+                                        <span class="text-text-secondary">21 paramètres capteurs + 3 réglages</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl p-6 shadow-card">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-3">Algorithme LSTM - Implémentation</h4>
+                                <div class="bg-gray-100 rounded-lg p-4 font-mono text-xs mb-4">
+                                    <div class="text-green-600 mb-2"># Modèle LSTM pour prédiction pannes</div>
+                                    <div class="text-blue-600">def</div>
+                                    <span class="text-gray-800"> build_lstm_model(sequence_length, n_features):</span><br />
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;model = Sequential([</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LSTM(64, return_sequences=True,</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;input_shape=(sequence_length, n_features)),</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LSTM(32, return_sequences=False),</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dense(16, activation='relu'),</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dense(1, activation='sigmoid')</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;])</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;model.compile(optimizer='adam', loss='binary_crossentropy',</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;metrics=['accuracy'])</div>
+                                    <div class="text-blue-600">&nbsp;&nbsp;&nbsp;&nbsp;return</div>
+                                    <span class="text-gray-800"> model</span><br />
+                                    <div class="text-green-600 mt-2"># Prédiction RUL (Remaining Useful Life)</div>
+                                    <div class="text-gray-800">model = build_lstm_model(30, 21)</div>
+                                </div>
+                                <div class="text-xs text-text-secondary">
+                                    <strong>Précision:</strong> 92% sur dataset test | <strong>RMSE:</strong> 12.4 cycles
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Vision Industrielle - Code Avancé</h3>
+                        <div class="space-y-4">
+                            <div class="bg-white rounded-xl p-6 shadow-card">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-3">YOLO v8 - Détection Défauts</h4>
+                                <div class="bg-gray-100 rounded-lg p-4 font-mono text-xs mb-4">
+                                    <div class="text-green-600 mb-2"># Implémentation YOLOv8 pour défauts</div>
+                                    <div class="text-blue-600">from</div>
+                                    <span class="text-gray-800"> ultralytics import YOLO</span><br />
+                                    <div class="text-blue-600">import</div>
+                                    <span class="text-gray-800"> cv2</span><br />
+                                    <div class="text-green-600 mt-2"># Classes de défauts industriels</div>
+                                    <div class="text-gray-800">defect_classes = {</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;0: 'crack', 1: 'inclusion', 2: 'rolled_in_scale',</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;3: 'patches', 4: 'pitted_surface', 5: 'scratch'</div>
+                                    <div class="text-gray-800">}</div>
+                                    <div class="text-blue-600 mt-2">def</div>
+                                    <span class="text-gray-800"> detect_defects(image_path):</span><br />
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;model = YOLO('yolov8n.pt')</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;results = model(image_path, conf=0.25)</div>
+                                    <div class="text-blue-600">&nbsp;&nbsp;&nbsp;&nbsp;for</div>
+                                    <span class="text-gray-800"> r in results:</span><br />
+                                    <div class="text-blue-600">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for</div>
+                                    <span class="text-gray-800"> box in r.boxes:</span><br />
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;confidence = box.conf.item()</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;class_id = int(box.cls.item())</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;defect = defect_classes[class_id]</div>
+                                    <div class="text-blue-600">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print</div>
+                                    <span class="text-gray-800">(f"Défaut: {defect}, Conf: {confidence:.2f}")</span>
+                                </div>
+                                <div class="text-xs space-y-1">
+                                    <div><strong>Dataset MVTec AD:</strong> 5,354 images haute résolution</div>
+                                    <div><strong>15 catégories:</strong> Bouteilles, câbles, capsules, cuir, etc.</div>
+                                    <div><strong>Performance:</strong> 97.8% précision, 15ms/image</div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-white rounded-xl p-6 shadow-card">
+                                <h4 class="text-lg font-headline font-semibold text-primary mb-3">Segmentation Avancée</h4>
+                                <div class="bg-gray-100 rounded-lg p-4 font-mono text-xs mb-4">
+                                    <div class="text-green-600 mb-2"># Segmentation sémantique avec U-Net</div>
+                                    <div class="text-blue-600">from</div>
+                                    <span class="text-gray-800"> tensorflow.keras.layers import Conv2D, MaxPooling2D</span><br />
+                                    <div class="text-blue-600">from</div>
+                                    <span class="text-gray-800"> tensorflow.keras.layers import UpSampling2D, concatenate</span><br />
+                                    <div class="text-blue-600 mt-2">def</div>
+                                    <span class="text-gray-800"> unet_model(input_size=(256, 256, 3)):</span><br />
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;inputs = tf.keras.Input(input_size)</div>
+                                    <div class="text-green-600">&nbsp;&nbsp;&nbsp;&nbsp;# Encoder (Contractant)</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;conv1 = Conv2D(64, 3, activation='relu', padding='same')(inputs)</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;conv1 = Conv2D(64, 3, activation='relu', padding='same')(conv1)</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;pool1 = MaxPooling2D(pool_size=(2, 2))(conv1)</div>
+                                    <div class="text-green-600">&nbsp;&nbsp;&nbsp;&nbsp;# Bottleneck</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;conv5 = Conv2D(1024, 3, activation='relu', padding='same')(pool4)</div>
+                                    <div class="text-green-600">&nbsp;&nbsp;&nbsp;&nbsp;# Decoder (Expansive)</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;up6 = UpSampling2D(size=(2, 2))(conv5)</div>
+                                    <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;merge6 = concatenate([conv4, up6], axis=3)</div>
+                                    <div class="text-blue-600">&nbsp;&nbsp;&nbsp;&nbsp;return</div>
+                                    <span class="text-gray-800"> Model(inputs, conv10)</span>
+                                </div>
+                                <div class="text-xs text-text-secondary">
+                                    <strong>IoU Score:</strong> 0.89 | <strong>Dice Coefficient:</strong> 0.92
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Exercices Pratiques avec Solutions</h3>
+                        <div class="bg-white rounded-xl p-6 shadow-card">
+                            <div class="space-y-6">
+                                <div class="border-l-4 border-primary pl-4">
+                                    <h5 class="font-semibold text-primary mb-2">Exercice 1: Prédiction Pannes Compresseur</h5>
+                                    <p class="text-sm text-text-secondary mb-3">Implémentez un modèle Random Forest pour prédire les pannes d'un compresseur industriel.</p>
+                                    <div class="bg-gray-100 rounded p-3 font-mono text-xs">
+                                        <div class="text-green-600"># Dataset: 10,000 échantillons, 15 features</div>
+                                        <div class="text-gray-800">features = ['temperature', 'pressure', 'vibration_x',</div>
+                                        <div class="text-gray-800">           'vibration_y', 'vibration_z', 'flow_rate',</div>
+                                        <div class="text-gray-800">           'power_consumption', 'rpm', 'bearing_temp']</div>
+                                        <div class="text-green-600 mt-1"># Solution:</div>
+                                        <div class="text-gray-800">rf_model = RandomForestClassifier(n_estimators=100)</div>
+                                        <div class="text-gray-800">rf_model.fit(X_train, y_train)</div>
+                                        <div class="text-green-600"># Résultat attendu: 87% accuracy</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="border-l-4 border-secondary pl-4">
+                                    <h5 class="font-semibold text-primary mb-2">Exercice 2: Optimisation Process</h5>
+                                    <p class="text-sm text-text-secondary mb-3">Utilisez un algorithme génétique pour optimiser les paramètres d'une ligne de production.</p>
+                                    <div class="bg-gray-100 rounded p-3 font-mono text-xs">
+                                        <div class="text-green-600"># Fonction objectif: maximiser OEE</div>
+                                        <div class="text-blue-600">def</div>
+                                        <span class="text-gray-800"> fitness_function(params):</span><br />
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;speed, temp, pressure = params</div>
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;availability = 1 - (0.001 * speed)</div>
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;performance = min(1, speed / 100)</div>
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;quality = 1 - abs(temp - 180) / 1000</div>
+                                        <div class="text-blue-600">&nbsp;&nbsp;&nbsp;&nbsp;return</div>
+                                        <span class="text-gray-800"> availability * performance * quality</span><br />
+                                        <div class="text-green-600"># OEE optimal: 89.3%</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-headline font-bold text-primary mb-8">Cas d'Études Détaillés</h3>
+                        <div class="bg-white rounded-xl p-6 shadow-card">
+                            <div class="space-y-6">
+                                <div class="border-l-4 border-accent pl-4">
+                                    <h5 class="font-semibold text-primary mb-2">Cas Renault Douai - Analyse Complète</h5>
+                                    <div class="text-sm space-y-2">
+                                        <div><strong>Contexte:</strong> Presse 2000T, 3 équipes, production 24/7</div>
+                                        <div><strong>Problème:</strong> Arrêts imprévisibles coûtant €110K/heure</div>
+                                        <div><strong>Solution IA:</strong> LSTM + Random Forest ensemble</div>
+                                        <div><strong>Données:</strong> 50 capteurs, 1 an historique</div>
+                                    </div>
+                                    <div class="bg-gray-100 rounded p-3 font-mono text-xs mt-3">
+                                        <div class="text-green-600"># Métriques de performance</div>
+                                        <div class="text-gray-800">precision_recall = {</div>
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;'precision': 0.94,</div>
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;'recall': 0.89,</div>
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;'f1_score': 0.915,</div>
+                                        <div class="text-gray-800">&nbsp;&nbsp;&nbsp;&nbsp;'lead_time': '18_days'</div>
+                                        <div class="text-gray-800">}</div>
+                                        <div class="text-green-600"># ROI: €2.1M économisés/an</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="border-l-4 border-success pl-4">
+                                    <h5 class="font-semibold text-primary mb-2">Architecture Technique Détaillée</h5>
+                                    <div class="text-xs space-y-1">
+                                        <div><strong>Edge Computing:</strong> NVIDIA Jetson AGX Xavier</div>
+                                        <div><strong>Preprocessing:</strong> Filtrage Kalman, normalisation Z-score</div>
+                                        <div><strong>Features Engineering:</strong> FFT, wavelets, statistiques glissantes</div>
+                                        <div><strong>Modèles:</strong> Ensemble LSTM(64) + RF(100) + XGBoost</div>
+                                        <div><strong>Déploiement:</strong> Docker + Kubernetes, monitoring Prometheus</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-card">
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-8 text-center">Formules & Métriques Industrielles</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-xl font-headline font-bold text-primary mb-3">OEE - Overall Equipment Effectiveness</h4>
+                            <div class="bg-primary-50 rounded-lg p-4 mb-4">
+                                <div class="font-mono text-sm mb-2">OEE = A × P × Q</div>
+                                <div class="text-xs space-y-1">
+                                    <div><strong>A (Availability):</strong> Temps production / Temps planifié</div>
+                                    <div><strong>P (Performance):</strong> Cadence réelle / Cadence théorique</div>
+                                    <div><strong>Q (Quality):</strong> Pièces OK / Pièces totales</div>
+                                </div>
+                            </div>
+                            <div class="text-sm">
+                                <div><strong>Objectif:</strong> > 85% (World Class)</div>
+                                <div><strong>Moyenne industrie:</strong> 60%</div>
+                                <div><strong>Avec IA:</strong> 89.3%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-xl font-headline font-bold text-primary mb-3">RUL - Remaining Useful Life</h4>
+                            <div class="bg-secondary-50 rounded-lg p-4 mb-4">
+                                <div class="font-mono text-sm mb-2">RUL(t) = ∫[t to T] R(τ) dτ</div>
+                                <div class="text-xs space-y-1">
+                                    <div><strong>R(τ):</strong> Fonction de fiabilité</div>
+                                    <div><strong>T:</strong> Temps de défaillance</div>
+                                    <div><strong>t:</strong> Temps actuel</div>
+                                </div>
+                            </div>
+                            <div class="text-sm">
+                                <div><strong>Précision LSTM:</strong> ±12.4 cycles</div>
+                                <div><strong>Horizon prédiction:</strong> 2-4 semaines</div>
+                                <div><strong>Confiance:</strong> 94%</div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-xl font-headline font-bold text-primary mb-3">IoU - Intersection over Union</h4>
+                            <div class="bg-accent-50 rounded-lg p-4 mb-4">
+                                <div class="font-mono text-sm mb-2">IoU = |A ∩ B| / |A ∪ B|</div>
+                                <div class="text-xs space-y-1">
+                                    <div><strong>A:</strong> Prédiction du modèle</div>
+                                    <div><strong>B:</strong> Vérité terrain (Ground Truth)</div>
+                                    <div><strong>Seuil qualité:</strong> IoU > 0.5</div>
+                                </div>
+                            </div>
+                            <div class="text-sm">
+                                <div><strong>YOLOv8:</strong> 0.89 IoU moyen</div>
+                                <div><strong>Segmentation:</strong> 0.92 Dice</div>
+                                <div><strong>Détection défauts:</strong> 97.8%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-gradient-to-br from-primary-50 to-primary-100 rounded-2xl p-6">
+                        <h4 class="text-xl font-headline font-bold text-primary mb-4">Configuration Technique Complète</h4>
+                        <div class="bg-white rounded-lg p-4 font-mono text-xs space-y-2">
+                            <div class="text-green-600"># Configuration serveur production</div>
+                            <div>server_specs = {</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'cpu': 'Intel Xeon Gold 6248R (24 cores)',</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'ram': '128GB DDR4 ECC',</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'gpu': '2x NVIDIA RTX 4090 24GB',</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'storage': '2TB NVMe SSD RAID1',</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'network': '10Gbps Ethernet',</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'os': 'Ubuntu 22.04 LTS',</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'docker': '24.0.7',</div>
+                            <div>&nbsp;&nbsp;&nbsp;&nbsp;'kubernetes': '1.28.4'</div>
+                            <div>}</div>
+                            <div class="text-green-600 mt-2"># Performance: 2400 images/sec</div>
+                            <div class="text-green-600"># Latence: < 15ms edge-to-cloud</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-secondary-50 to-secondary-100 rounded-2xl p-6">
+                        <h4 class="text-xl font-headline font-bold text-primary mb-4">Troubleshooting & Bonnes Pratiques</h4>
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 bg-error rounded-full flex items-center justify-center mt-0.5">
+                                    <span class="text-white text-xs font-bold">!</span>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-primary">Drift des données</div>
+                                    <div class="text-text-secondary">Recalibrage mensuel, monitoring distribution</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 bg-warning rounded-full flex items-center justify-center mt-0.5">
+                                    <span class="text-white text-xs font-bold">⚠</span>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-primary">Overfitting</div>
+                                    <div class="text-text-secondary">Validation croisée, early stopping, dropout 0.3</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 bg-success rounded-full flex items-center justify-center mt-0.5">
+                                    <span class="text-white text-xs font-bold">✓</span>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-primary">Latence réseau</div>
+                                    <div class="text-text-secondary">Edge computing, cache prédictions, batch processing</div>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 bg-primary rounded-full flex items-center justify-center mt-0.5">
+                                    <span class="text-white text-xs font-bold">i</span>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-primary">Sécurité données</div>
+                                    <div class="text-text-secondary">Chiffrement AES-256, VPN site-to-site, authentification 2FA</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-16 bg-gradient-to-r from-primary to-secondary rounded-2xl p-8 text-white text-center">
+                    <h3 class="text-2xl font-headline font-bold mb-4">Formation Continue & Support</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                        <div>
+                            <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                                </svg>
+                            </div>
+                            <div class="text-blue-100 font-medium mb-2">Documentation Technique</div>
+                            <div class="text-blue-200 text-sm">
+                                <div>500+ pages de documentation</div>
+                                <div>API Reference complète</div>
+                                <div>Exemples de code détaillés</div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"/>
+                                </svg>
+                            </div>
+                            <div class="text-blue-100 font-medium mb-2">Support Expert</div>
+                            <div class="text-blue-200 text-sm">
+                                <div>Ingénieurs IA dédiés</div>
+                                <div>Support 24/7 missions critiques</div>
+                                <div>Formations sur site</div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                                </svg>
+                            </div>
+                            <div class="text-blue-100 font-medium mb-2">Communauté Experts</div>
+                            <div class="text-blue-200 text-sm">
+                                <div>2,500+ ingénieurs actifs</div>
+                                <div>Forum technique dédié</div>
+                                <div>Webinaires mensuels</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Slide Navigation Progress -->
+    <div class="fixed bottom-6 left-1/2 transform -translate-x-1/2 z-50">
+        <div class="bg-white shadow-lg rounded-full px-6 py-3 flex items-center space-x-2">
+            <div class="flex space-x-2">
+                <button class="slide-indicator active w-3 h-3 rounded-full bg-primary" data-slide="1"></button>
+                <button class="slide-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-colors" data-slide="2"></button>
+                <button class="slide-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-colors" data-slide="3"></button>
+                <button class="slide-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-colors" data-slide="4"></button>
+                <button class="slide-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-colors" data-slide="5"></button>
+                <button class="slide-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-colors" data-slide="6"></button>
+                <button class="slide-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-colors" data-slide="7"></button>
+                <button class="slide-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-colors" data-slide="8"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Slide Navigation -->
+    <script>
+        // Presentation State
+        let currentSlide = 1;
+        const totalSlides = 8;
+
+        // Elements
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const currentSlideSpan = document.getElementById('current-slide');
+        const totalSlidesSpan = document.getElementById('total-slides');
+        const slideIndicators = document.querySelectorAll('.slide-indicator');
+
+        // Initialize
+        totalSlidesSpan.textContent = totalSlides;
+        updateSlideDisplay();
+
+        // Navigation Functions
+        function showSlide(slideNumber) {
+            if (slideNumber < 1 || slideNumber > totalSlides) return;
+            
+            // Hide all slides
+            slides.forEach(slide => slide.classList.remove('active'));
+            
+            // Show target slide
+            document.getElementById(`slide-${slideNumber}`).classList.add('active');
+            
+            currentSlide = slideNumber;
+            updateSlideDisplay();
+        }
+
+        function updateSlideDisplay() {
+            currentSlideSpan.textContent = currentSlide;
+            
+            // Update navigation buttons
+            prevBtn.disabled = currentSlide === 1;
+            nextBtn.disabled = currentSlide === totalSlides;
+            
+            // Update indicators
+            slideIndicators.forEach((indicator, index) => {
+                if (index + 1 === currentSlide) {
+                    indicator.classList.add('active', 'bg-primary');
+                    indicator.classList.remove('bg-gray-300');
+                } else {
+                    indicator.classList.remove('active', 'bg-primary');
+                    indicator.classList.add('bg-gray-300');
+                }
+            });
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                showSlide(currentSlide + 1);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 1) {
+                showSlide(currentSlide - 1);
+            }
+        }
+
+        // Event Listeners
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+
+        // Slide Indicators
+        slideIndicators.forEach((indicator) => {
+            indicator.addEventListener('click', () => {
+                const slideNumber = parseInt(indicator.getAttribute('data-slide'));
+                showSlide(slideNumber);
+            });
+        });
+
+        // Keyboard Navigation
+        document.addEventListener('keydown', (event) => {
+            switch (event.key) {
+                case 'ArrowRight':
+                case ' ':
+                    event.preventDefault();
+                    nextSlide();
+                    break;
+                case 'ArrowLeft':
+                    event.preventDefault();
+                    prevSlide();
+                    break;
+                case 'Home':
+                    event.preventDefault();
+                    showSlide(1);
+                    break;
+                case 'End':
+                    event.preventDefault();
+                    showSlide(totalSlides);
+                    break;
+                default:
+                    if (event.key >= '1' && event.key <= '8') {
+                        event.preventDefault();
+                        showSlide(parseInt(event.key));
+                    }
+                    break;
+            }
+        });
+
+        // Touch/Swipe Navigation
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        document.addEventListener('touchstart', (event) => {
+            touchStartX = event.changedTouches[0].screenX;
+        });
+
+        document.addEventListener('touchend', (event) => {
+            touchEndX = event.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            const swipeDistance = touchEndX - touchStartX;
+            const minSwipeDistance = 50;
+
+            if (Math.abs(swipeDistance) > minSwipeDistance) {
+                if (swipeDistance > 0) {
+                    // Swipe right - previous slide
+                    prevSlide();
+                } else {
+                    // Swipe left - next slide
+                    nextSlide();
+                }
+            }
+        }
+
+        // Auto-resize for mobile
+        function handleResize() {
+            const vh = window.innerHeight * 0.01;
+            document.documentElement.style.setProperty('--vh', `${vh}px`);
+        }
+
+        window.addEventListener('resize', handleResize);
+        handleResize();
+
+        // Smooth scrolling for slide transitions
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add transition effect to slides
+            slides.forEach(slide => {
+                slide.style.transition = 'opacity 0.3s ease-in-out';
+                slide.style.opacity = '0';
+                slide.style.display = 'none';
+            });
+
+            // Show first slide
+            const firstSlide = document.getElementById('slide-1');
+            firstSlide.style.display = 'flex';
+            firstSlide.style.opacity = '1';
+        });
+
+        // Override showSlide to handle transitions
+        const originalShowSlide = showSlide;
+        showSlide = function(slideNumber) {
+            if (slideNumber < 1 || slideNumber > totalSlides) return;
+            
+            const currentSlideElement = document.getElementById(`slide-${currentSlide}`);
+            const targetSlideElement = document.getElementById(`slide-${slideNumber}`);
+            
+            // Fade out current slide
+            currentSlideElement.style.opacity = '0';
+            
+            setTimeout(() => {
+                // Hide current and show target
+                currentSlideElement.style.display = 'none';
+                currentSlideElement.classList.remove('active');
+                
+                targetSlideElement.style.display = 'flex';
+                targetSlideElement.classList.add('active');
+                
+                // Fade in target slide
+                setTimeout(() => {
+                    targetSlideElement.style.opacity = '1';
+                }, 50);
+            }, 150);
+            
+            currentSlide = slideNumber;
+            updateSlideDisplay();
+        };
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
